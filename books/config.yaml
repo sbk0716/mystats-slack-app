@@ -1,0 +1,22 @@
+title: "Slack Platform実践入門 ― Deno SDKで作る振り返りBot"
+summary: |
+  Slack Platformの基礎から実践まで、MyStatsアプリを段階的に構築するハンズオン。
+  Custom Function、Workflow、Datastore、JSONエクスポート、非同期ジョブ処理を網羅。
+topics: ["slack", "deno", "typescript", "workflow", "automation"]
+published: false
+price: 0
+chapters:
+  - summary
+  - 01-introduction
+  - 02-environment-setup
+  - 03-hello-world
+  - 04-custom-functions
+  - 05-workflow-builder
+  - 06-triggers
+  - 07-datastore
+  - 08-message-collection
+  - 09-file-export
+  - 10-job-queue
+  - 11-production-deploy
+  - 12-tips-and-pitfalls
+  - appendix-reference
